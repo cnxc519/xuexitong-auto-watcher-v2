@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.log.*
+diagnostics/
+
+# Course screenshots stay local. Track only the UI templates used for matching.
+*.png
+!/orange_button.png
+!/play_button.png
+!/play_button_[0-9].png
+!/pdf.png
+!/retry.png
